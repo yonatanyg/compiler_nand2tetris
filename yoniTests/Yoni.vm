@@ -1,0 +1,31 @@
+function Yoni.yoniFunc 0
+push argument 0
+pop pointer 0
+push constant 1
+push constant 2
+add
+push constant 3
+add
+push constant 4
+add
+call Output.printInt 1
+pop temp 0
+push constant 0
+return
+function Yoni.g 1
+push constant 6
+push constant 5
+gt
+if-goto IF_TRUE0
+goto IF_FALSE0
+label IF_TRUE0
+push constant 1
+return
+label IF_FALSE0
+push constant 5
+pop local 0
+push local 0
+shiftright
+pop local 0
+push constant 2
+return

@@ -1,0 +1,21 @@
+class Yoni {
+
+   method void yoniFunc() {
+      do Output.printInt(1 + 2 + 3 + 4);
+      return;
+   }
+
+   function int g(){
+	var int x;
+	if (6>5){
+		return 1;
+   	}
+
+	
+ 	let x = 5;
+	let x = #x;
+	return 2;
+	
+}
+
+}
